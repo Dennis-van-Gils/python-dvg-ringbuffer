@@ -1,0 +1,40 @@
+# Automatically detect text files and normalize to LF
+* text=auto eol=lf
+
+# Explicitly treat common source files as text
+*.c       text eol=lf
+*.cpp     text eol=lf
+*.h       text eol=lf
+*.hpp     text eol=lf
+*.py      text eol=lf
+*.js      text eol=lf
+*.ts      text eol=lf
+*.jsx     text eol=lf
+*.tsx     text eol=lf
+*.java    text eol=lf
+*.go      text eol=lf
+*.rs      text eol=lf
+*.sh      text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.json    text eol=lf
+*.xml     text eol=lf
+*.md      text eol=lf
+
+# Windows-specific scripts
+*.bat     text eol=crlf
+*.cmd     text eol=crlf
+
+# Binary files must not be modified
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.pdf     binary
+*.exe     binary
+*.dll     binary
+
+# Firmware images
+CURRENT.UF2     binary
+firmware.bin    binary
+firmware.hex    binary
